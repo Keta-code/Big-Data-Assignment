@@ -1,0 +1,70 @@
+Python 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+= RESTART: C:/Users/karin/Desktop/CIS 2532 Python/week 12/hw12 IrbeK/ch17/17.1 IrbeK.py
+EXERCISE 17.1 (Books Database)
+
+a) Authors last names (descending):
+Wald
+Quirk
+Deitel
+Deitel
+Deitel
+
+b) Book titles (ascending):
+Android 6 for Programmers
+Android How to Program
+C How to Program
+C++ How to Program
+Internet & WWW How to Program
+Intro to Python for CS and DS
+Java How to Program
+Visual Basic 2012 How to Program
+Visual C# How to Program
+Visual C++ How to Program
+
+c) INNER JOIN select all the books for a specific author:
+   Enter the author last name: Deitel
+
+   title | copyright | isbn
+   ------------------------
+   Android 6 for Programmers | 2016 | 0134289366
+   Android 6 for Programmers | 2016 | 0134289366
+   Android How to Program | 2017 | 0134444302
+   Android How to Program | 2017 | 0134444302
+   C How to Program | 2016 | 0133976890
+   C How to Program | 2016 | 0133976890
+   C++ How to Program | 2017 | 0134448235
+   C++ How to Program | 2017 | 0134448235
+   Internet & WWW How to Program | 2012 | 0132151006
+   Internet & WWW How to Program | 2012 | 0132151006
+   Internet & WWW How to Program | 2012 | 0132151006
+   Intro to Python for CS and DS | 2020 | 0135404673
+   Intro to Python for CS and DS | 2020 | 0135404673
+   Java How to Program | 2018 | 0134743350
+   Java How to Program | 2018 | 0134743350
+   Visual Basic 2012 How to Program | 2014 | 0133406954
+   Visual Basic 2012 How to Program | 2014 | 0133406954
+   Visual Basic 2012 How to Program | 2014 | 0133406954
+   Visual C# How to Program | 2017 | 0134601548
+   Visual C# How to Program | 2017 | 0134601548
+   Visual C++ How to Program | 2008 | 0136151574
+   Visual C++ How to Program | 2008 | 0136151574
+
+d) Insert a new author
+   Enter new author FIRST name: J.K.
+   Enter new author LAST name: Rowling
+   Inserted author: J.K. Rowling (id = 6)
+
+e) Insert a new title for an author
+Enter new book ISBN (10 digits like 0123456789):    9780747532699
+Enter new book TITLE: Harry Potter and the Philosopher's Stone
+Enter edition (number): 1
+Enter copyright year (YYYY): 1997
+
+   Inserted new title and linked it to the new author.
+   Author id: 6
+   ISBN: 9780747532699
+   Title: Harry Potter and the Philosopher's Stone
+
+Done.
